@@ -2,7 +2,7 @@
 
 ![The Custom Boxes](https://www.thecustomboxes.com/uploads_f/1708959432.The-Custom-Boxe.webp)
 
-The Custom Boxes delivers the latest [customized packaging](https://www.thecustomboxes.com) and box printing services. We offer custom made boxes, retail boxes, Luxury rigid boxes, kraft boxes, and mailer boxes with low minimum's & Competitive Prices.
+The Custom Boxes delivers the latest [customized packaging](https://www.thecustomboxes.com) and box printing services. We offer custom made boxes, retail boxes, Luxury rigid boxes, kraft boxes, and [software boxes](https://www.thecustomboxes.com/software-boxes/) with low minimum's & Competitive Prices.
 
 Locations:
 
